@@ -1,0 +1,3 @@
+Welcome to the StraightforwardNeuralNetwork wiki!
+
+# WORK IN PROGRESS ...
