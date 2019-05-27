@@ -25,11 +25,11 @@ snn::StraightforwardNeuralNetwork neuralNetwork({784, 100, 10});
 neuralNetwork.trainingStart(data);
 this_thread::sleep_for(10m); 
 ```
-see more detail
+[see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/3.-Training)
 
 ### 3. Use
 ```C++
 neuralNetwork.trainingStart(data);
 this_thread::sleep_for(10m); 
 ```
-[see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/3.-Training)
+[see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/4.-Use)
