@@ -29,7 +29,6 @@ this_thread::sleep_for(10m);
 
 ### 3. Use
 ```C++
-neuralNetwork.trainingStart(data);
-this_thread::sleep_for(10m); 
+
 ```
 [see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/4.-Use)
