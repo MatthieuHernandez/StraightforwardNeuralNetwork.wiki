@@ -27,7 +27,7 @@ this_thread::sleep_for(10m);
 ```
 [see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/3.-Training)
 
-### 3. Use
+### 4. Use
 ```C++
 
 ```
