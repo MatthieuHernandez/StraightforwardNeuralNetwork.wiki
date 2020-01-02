@@ -11,7 +11,7 @@ vector<vector<float>> expectedOutput;
 
 snn::StraightforwardData data(snn::regression, inputData, expectedOutput);
 ```
-[see more details](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/1.-Dataset)
+[see more details](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/1.-Dataset-construction)
 
 
 ### 2. Neural network creation
