@@ -31,6 +31,16 @@ neuralNetwork.stopTrainning(data);
 
 ### 4. Use
 ```C++
-
+int classNumber = neuralNetwork.computeCluster(data);
 ```
+or
+```C++
+vector<float> output = neuralNetwork.computeOutput(data);
+```
+You can also see exemples:
+* [Classification example](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/blob/master/examples/ClassificationExample.cpp)
+* [Multiple classification example](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/blob/master/examples/MultipleClassificationExemple.cpp)
+* [Regression example](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/blob/master/examples/RegressionExample.cpp)
+
+
 [see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/4.-Use)
