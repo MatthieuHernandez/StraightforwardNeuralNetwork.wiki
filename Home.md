@@ -16,7 +16,7 @@ snn::StraightforwardData data(snn::regression, inputData, expectedOutput);
 
 ### 2. Neural network creation
 ```C++
-snn::StraightforwardNeuralNetwork neuralNetwork(784,  {AllToALl(100), AllToAll(10)});
+snn::StraightforwardNeuralNetwork neuralNetwork(784,  {AllToAll(100), AllToAll(10)});
 ```
 [see more details](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/2.-Neural-Network)
 
