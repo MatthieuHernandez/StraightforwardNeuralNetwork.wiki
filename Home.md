@@ -22,8 +22,9 @@ snn::StraightforwardNeuralNetwork neuralNetwork({784, 100, 10});
 
 ### 3. Training
 ```C++
-neuralNetwork.trainingStart(data);
-this_thread::sleep_for(10m); 
+neuralNetwork.starTraning(data);
+neuralNetwork.waitFor(60s || 0.92_acc || 100_ep); // The neural network trains up to 92% accuracy or 60 seconds or 100 epochs.
+neuralNetwork.stopTrainning(data);
 ```
 [see more detail](https://github.com/MatthieuHernandez/StraightforwardNeuralNetwork/wiki/3.-Training)
 
