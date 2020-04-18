@@ -1,1 +1,1 @@
-:warning: _Be careful, some of the documentation may not be up to date._
+:warning: _Be careful, some of the documentation may not be up to date. If in doubt, look at the source code._
