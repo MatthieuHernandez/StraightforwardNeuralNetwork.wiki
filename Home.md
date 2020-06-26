@@ -30,8 +30,8 @@ or
 traightforwardNeuralNetwork neuralNetwork({
         Input(28, 28, 1),
         Convolution(1, 5, ReLu),
-        AllToAll(70, tanh),
-        AllToAll(10, sigmoid)
+        FullyConnected(70, tanh),
+        FullyConnected(10, sigmoid)
         });
 ```
 Create your neural network by choosing the appropriate architecture for the data.
