@@ -20,9 +20,9 @@ Encapsulate the data in a Data object according to the type of problem, regressi
 ```C++
 StraightforwardNeuralNetwork neuralNetwork({
         Input(784),
-        AllToAll(150, sigmoid),
-        AllToAll(70, sigmoid),
-        AllToAll(10, sigmoid)
+        FullyConnected(150, sigmoid),
+        FullyConnected(70, sigmoid),
+        FullyConnected(10, sigmoid)
     });
 ```
 or
