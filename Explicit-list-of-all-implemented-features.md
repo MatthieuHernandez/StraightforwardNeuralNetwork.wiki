@@ -22,10 +22,10 @@
 * Windows and Linux compilation
  * Save and Load neural network from file
 ## Tests
-* Unit tests
+* **Unit tests**
   * Linux with GCC
   * Windows with MSVC
-* Datasets tested 
+* **Datasets tested**
   * Iris
   * Wine
   * MNIST
