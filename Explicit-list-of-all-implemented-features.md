@@ -19,8 +19,8 @@
   * **Temporal data**
   * **Time Series**
 ## Other Features
-* Windows and Linux compilation
- * Save and Load neural network from file
+* **Windows and Linux compilation**
+* **Save and Load neural network from file**
 ## Tests
 * **Unit tests**
   * Linux with GCC
