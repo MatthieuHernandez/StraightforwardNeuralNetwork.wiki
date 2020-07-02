@@ -21,11 +21,14 @@
 ## Other Features
 * Windows and Linux compilation
  * Save and Load neural network from file
-## Tests and Datasets
-## Datasets
-* Iris
-* Wine
-* MNIST
-* Fashion-MNIST
-* CIFAR-10
+## Tests
+* Unit tests
+  * Linux with GCC
+  * Windows with MSVC
+* Datasets tested 
+  * Iris
+  * Wine
+  * MNIST
+  * Fashion-MNIST
+  * CIFAR-10
 
