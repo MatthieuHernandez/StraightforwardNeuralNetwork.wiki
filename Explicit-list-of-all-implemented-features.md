@@ -1,4 +1,3 @@
-# Explicit list of all implemented feature
 ## Neural Network Models and Architectures
 * **Layers**
   * Fully Connected layer
@@ -11,7 +10,7 @@
   * ReLU
   * Gaussian
   * Identity
-## Learning Algorithms And Optimizations
+## Learning Algorithms and Optimizations
 * **Back-propagation algorithms**
   * Stochastic gradient descent with Momentum
 ## Data
