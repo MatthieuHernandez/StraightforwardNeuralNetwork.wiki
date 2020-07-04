@@ -14,10 +14,12 @@
 * **Back-propagation algorithms**
   * Stochastic gradient descent with Momentum
 ## Data
-  * **Simple data**
-  * **Multidimensional data**
-  * **Temporal data**
-  * **Time Series**
+  * **Multiple data type managed**
+    * Simple data
+    * 2D data
+    * Temporal data
+    * Time Series
+  * **automatic normalization of data**
 ## Other Features
 * **Windows and Linux compilation**
 * **Save and Load neural network from file**
