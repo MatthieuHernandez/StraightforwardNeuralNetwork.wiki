@@ -13,6 +13,9 @@
 ## Learning Algorithms and Optimizations
 * **Back-propagation algorithms**
   * Stochastic gradient descent with Momentum
+  * Adam
+* **Layer optimizers**
+ * Dropout
 ## Data
   * **Multiple data type managed**
     * Simple data
