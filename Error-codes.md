@@ -5,8 +5,6 @@ This is the error codes list returned by `int StraightforwardNeuralNetwork::isVa
 |**Neural Network error**|
 |101 | invalid number of inputs | Number of inputs must be between 0 and 2,073,600 (1080 x 1920). |
 |102 | invalid number of layers | Number of layer must be between 0 and 1,000. |
-|103 | invalid learning rate | Learning rate must be between 0 and 1. |
-|104 | invalid momentum | Momentum must be between 0 and 1. |
 |**Layer error**|
 |201 | invalid number of neurons | Neurons by layer must be between 1 and 1,000,000. |
 |202 | invalid number of outputs| Number of outputs must be equal to number of neurons inside layer. |
@@ -23,5 +21,11 @@ This is the error codes list returned by `int StraightforwardNeuralNetwork::isVa
 |404 | bad temporal data | Temporal data is badly created. |
 |405 | wrong size | Error in size of data. |
 |406 | wrong number of labels| Data type classification must have at least 2 labels.  |
+|**Optimizer**|
+|501 | invalid learning rate | Learning rate must be between 0 and 1. |
+|502 | invalid momentum | Momentum must be between 0 and 1. |
+|503 | invalid beta1 | Momentum must be between 0 and 1. |
+|504 | invalid beta2 | Momentum must be between 0 and 1. |
+|505 | invalid epsilon | Momentum must be between 0 and 1. |
 
-*isValid method don't throw error because the method is always supposed to be valid, otherwise it is an error in the library code unless you manually edit vectors.*
+*isValid method don't throw error because the method is always supposed to be valid, otherwise it is an error in the library code.*
